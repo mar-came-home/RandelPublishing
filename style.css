@@ -23,6 +23,7 @@ figure{margin:0}figcaption{font-size:.9rem;color:var(--soft);margin-top:8px}
 .steps{counter-reset:s;list-style:none;padding:0;margin:0}.steps li{counter-increment:s;padding:16px 0 16px 58px;position:relative;border-top:1px solid var(--line)}
 .steps li:before{content:counter(s);position:absolute;left:0;top:8px;font:600 2rem "Bodoni 72",Didot,serif;color:var(--copper)}
 .steps p{margin:0}.steps b{display:block}
+.status{font-weight:600;color:var(--copper)}.back{margin-top:1.5em}.steps+p{margin-top:1.2em}.three .card{margin-bottom:12px}
 .license{background:var(--green);color:#fff}.license a{color:var(--copper-light)}
 footer{background:var(--deep);color:#d5e0dc;padding:34px 0;font-size:.95rem}footer a{color:#fff}footer p{margin:0}
 blockquote{margin:0 0 1.2em;padding:0;font:600 1.5rem/1.35 "Bodoni 72","Libre Bodoni",Didot,Georgia,serif;color:var(--green);max-width:34ch}blockquote cite{display:block;margin-top:.5em;font:normal .95rem "Avenir Next",Avenir,sans-serif;color:var(--soft)}

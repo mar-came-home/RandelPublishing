@@ -2,10 +2,14 @@
 
 The website for Randel Publishing: handmade leather books, the tools used to make them, and how it's done.
 
-- `index.html`, `dragons.html`, `sewing-frame.html`, `sewing.html`: the pages
+- `index.html`: the home page
+- `tools.html`: the list of tools, with one page for each
+- `dragons.html`, `authors.html`, `sewing.html`: books, authors and process
 - `style.css`: colors, fonts and layout
 - `images`: pictures used on the pages
 - `downloads`: tool files to share
+
+The printable tools are new designs that have not been built yet. Read each guide before you use one.
 
 ## License
 
