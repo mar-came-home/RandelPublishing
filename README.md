@@ -4,7 +4,8 @@ The website for Randel Publishing: handmade leather books, the tools used to mak
 
 - `index.html`: the home page
 - `tools.html`: the list of tools, with one page for each
-- `dragons.html`, `authors.html`, `sewing.html`: books, authors and process
+- `dragons.html`, `authors.html`: books and authors
+- `how.html`: the process, with one page for each step
 - `style.css`: colors, fonts and layout
 - `images`: pictures used on the pages
 - `downloads`: tool files to share
