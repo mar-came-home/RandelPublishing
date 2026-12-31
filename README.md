@@ -8,6 +8,7 @@ The website for Randel Publishing: handmade leather books, the tools used to mak
 - `authors.html`: the authors
 - `how.html`: the process, with one page for each step
 - `style.css`: colors, fonts and layout
+- `version.py`: run `python3 version.py` after changing `style.css` or a `.js` file, so browsers fetch the new copy
 - `images`: pictures used on the pages
 - `downloads`: tool files to share
 
